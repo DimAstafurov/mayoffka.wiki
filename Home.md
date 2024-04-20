@@ -1,1 +1,5 @@
-Welcome to the mayoffka wiki!
+# Вот что нужно, чтобы запустить приложение:
+## [1. Настройте сервер](https://github.com/DimAstafurov/mayoffka/wiki/1.-Установка-и-настройка-сервера)
+## [2. Настройте приложение](https://github.com/DimAstafurov/mayoffka/wiki/2.-Запуск-и-настройка-приложения)
+## [3. Добавьте пользователей](https://github.com/DimAstafurov/mayoffka/wiki/3.-Добавление-пользователей-приложения)
+## 4. Погладить себя по головке и пользоваться приложением.
